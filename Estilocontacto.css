@@ -1,0 +1,59 @@
+html {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+
+div#encabezado {
+  background-color: #066CD6;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+  height: auto;
+}
+
+div#columna_principal{
+ float: left;
+ width: 100%;
+  height: 1300px;
+ background-color: #3393FA; 
+}
+
+.navbar {
+        margin: 0 px;
+        padding: 0 px;
+        text-align: left;
+        font-size: 19px;
+        list-style-type:none;
+        height: auto;
+        background-color: #60ABFB;
+        }
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 20px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #8DC2FC;
+}
+
+
+img {
+  display: block;
+  margin: 0 auto;
+}
